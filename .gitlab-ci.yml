@@ -4,7 +4,7 @@ stages:
 
 variables:
   APP_NAME: 'skopeo'
-  SKOPEO_VERSION: 'v1.24.1'
+  SKOPEO_VERSION: 'v1.25.1'
   ECR_HELPER_VERSION: '0.13.0'
   GCR_HELPER_VERSION: '2.2.3'
   ACR_HELPER_VERSION: '0.7.0'
@@ -13,7 +13,7 @@ variables:
   IMG_DEBIAN: 'public.ecr.aws/docker/library/debian:trixie-slim'
   IMG_BUILDAH: 'quay.io/buildah/stable:v1.46.1'
   IMG_GIT: 'docker.io/alpine/git:v2.56.1'
-  IMG_SKOPEO: 'public.ecr.aws/flakybitnet/skopeo:1.22.2-fb1'
+  IMG_SKOPEO: 'public.ecr.aws/flakybitnet/skopeo:1.24.1-fb1'
 
 distributives:
   stage: build
